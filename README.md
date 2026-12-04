@@ -6,9 +6,9 @@
 
 An entry for make.fun's "The One-Sentence Office Joke-Off" bounty: a small
 program that writes one original office-life joke, in a single sentence
-under 200 characters, to `/output/entry.txt`. The joke is about a broken
-coffee machine replaced by a "collaboration corner" — the whole office
-standing in a circle with empty mugs, calling it alignment.
+under 200 characters, to `/output/entry.txt`. The joke is about a
+promotion to Senior — the mistakes stay the same, only their name
+changes to "legacy decisions."
 
 ## Run it
 
