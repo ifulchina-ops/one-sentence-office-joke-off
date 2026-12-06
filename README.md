@@ -6,9 +6,11 @@
 
 An entry for make.fun's "The One-Sentence Office Joke-Off" bounty: a small
 program that writes one original office-life joke, in a single sentence
-under 200 characters, to `/output/entry.txt`. The joke is about a
-promotion to Senior — the mistakes stay the same, only their name
-changes to "legacy decisions."
+under 200 characters, to `/output/entry.txt`. Round 3: the joke is
+about the meeting's AI notetaker, which summarised the meeting as
+"nothing was decided" — the first honest minutes the office has ever
+had. (Round 2's Senior-promotion rename joke is retired; rename
+punchlines are a crowded vein in this field.)
 
 ## Run it
 
